@@ -8,7 +8,7 @@ What do we need to do in order to meet that goal?
 
 *  Display encrypted hash on the 7 segment displays.
 
-*   Hardcode a "input" to process on startup and display.
+*   Code a default "input" to process on startup and display.
 
 *   Option for a user to provide input.
 
