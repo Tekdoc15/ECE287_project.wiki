@@ -9,3 +9,6 @@ https://thalesdocs.com/gphsm/ptk/5.8/docs/Content/PTK-J/Ciphers/DES.htm
 
 Explanation of how to pad out key if needed.
 https://www.ibm.com/docs/en/zos/2.1.0?topic=rules-pkcs-padding-method
+
+Math explanation of what we need to recreate.
+https://page.math.tu-berlin.de/~kant/teaching/hess/krypto-ws2006/des.htm
