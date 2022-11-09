@@ -1,0 +1,1 @@
+The DE2-115 has * seven segment displays that we will be using for displaying output to the user/prompts as needed.
