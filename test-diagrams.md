@@ -1,7 +1,13 @@
 ```mermaid
 stateDiagram-v2
-  Start --> IP
-  IP --> Split
-  Split --> LH_Side
-  Split --> RH_Side
+    [*] --> Start
+    Start --> Encrypt
+    Encrypt --> Wait
+    state BigOrSmall <<choice>>
+    Wait --> BigOrSmall
+    BigOrSmall --> Display: Show chosen msg 
+    BigOrSmall --> Input: Time for user to type
+    Display --> Wait
+    Input --> Wait
+    
 ```
