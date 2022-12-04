@@ -12,3 +12,7 @@ National Institute of Standards and Technology. “Data Encryption Standard (DES
 [3]
 
 Grabbe, J Orlin. “The DES Algorithm Illustrated.” The Des Algorithm Illustrated, 2006, https://page.math.tu-berlin.de/~kant/teaching/hess/krypto-ws2006/des.htm. 
+
+[4]
+
+Loomis, S John. "Altera DE2 Project ps2lab1." 24 January 2008, https://johnloomis.org/digitallab/ps2lab1/ps2lab1.html#top 
