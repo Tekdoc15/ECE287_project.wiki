@@ -16,3 +16,7 @@ Grabbe, J Orlin. “The DES Algorithm Illustrated.” The Des Algorithm Illustra
 [4]
 
 Loomis, S John. "Altera DE2 Project ps2lab1." 24 January 2008, https://johnloomis.org/digitallab/ps2lab1/ps2lab1.html#top 
+
+[5]
+
+Keyboard module https://github.com/Zarci/DESEncryption_ECE287/blob/main/DESEncryption/inputControl.v
