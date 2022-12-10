@@ -6,7 +6,7 @@ If we were to continue to working on this project we could implement triple des 
 
 ## How we could have done it differently...
 
-Due to time constraints we chose DES encryption because although it is difficult to implement it is reasonable given our current level of education on the subject matter along with the given time constraint. We could have chose to implement a different encryption method, but since this was suggested we decided to with DES even though it can be broken very easily.
+Due to time constraints we chose DES encryption because although it is difficult to implement it is reasonable given our current level of education on the subject matter along with the given time constraint. We could have chose to implement a different encryption method, but since this was suggested we decided to go with DES even though it can be broken very easily.
 
 ## Possible improvements...
 
