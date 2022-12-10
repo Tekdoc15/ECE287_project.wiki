@@ -20,6 +20,6 @@ We used a case statement in an always block that updated anytime one of the valu
 110: LSB portion of the encrypted string that was input by the user on the keyboard
 111: MSB portion of the encrypted string that was input by the user on the keyboard
 
-## project misses
+## Project Misses
 
 We realized at time of project demo that we should have also included an option to allow for the user to select and see what the key was being used, we did program this in and take video of that for the video demo that is linked on the min page of this wiki and in the repository wiki but this was a oversight on our part.
