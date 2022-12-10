@@ -73,3 +73,38 @@ These XOR operations are done by first taking the right half string, expanding i
 | 24 25 26 27 28 29 |
 | 28 29 30 31 32 1 |
 
+This gives us a 48 bit string that we can XOR with a subkey we generated back when we were working on the cipher key earlier. Once we XOR those two together we then process the result through a series of tables that are referred to as "S Boxes" where the 48 bit string that we have is split into 8 6 bit segments, the 1st and 6th bit and then the 2nd through 5th bit are looked at to determine a row from 0-3 and then a column from 0-15 and that gives you a numerical value.
+
+The purpose of the S-Box permutation is to reduce the 48 bit string back down to a 32 bit string that we the shuffle around with a P-table permutation.
+
+
+|      P      |
+|-------------|
+|  16 7 20 21 |
+| 29 12 28 17 |
+|  1 15 23 26 |
+|  5 18 31 10 |
+|   2 8 24 14 |
+|   32 27 3 9 |
+|  19 13 30 6 |
+|  22 11 4 25 |
+
+Once we have the resulting 32 bit string we then XOR it with the left half string we had before. The resulting 32 bit string will then be our R sub 1 string and L sub 1 will be R sub 0 and this same pattern will continue until we generate R sub 16 and L sub 16.
+
+Once we have done all of that we then will concatenate the two strings back together again but the "Right" half and "Left" half will swap places.
+
+we then run this 64 bit string through a final permutation referred to as IP^-1.
+
+
+|          IP-1          |
+|------------------------|
+| 40 8 48 16 56 24 64 32 |
+| 39 7 47 15 55 23 63 31 |
+| 38 6 46 14 54 22 62 30 |
+| 37 5 45 13 53 21 61 29 |
+| 36 4 44 12 52 20 60 28 |
+| 35 3 43 11 51 19 59 27 |
+| 34 2 42 10 50 18 58 26 |
+|  33 1 41 9 49 17 57 25 |
+
+And we finally have our encrypted string that we can output.
