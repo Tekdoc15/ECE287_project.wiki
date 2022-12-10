@@ -1,6 +1,6 @@
 There are many steps to properly performing DES encryption. This page will detail what we need to do and how we approached each step.
 
-Step one: Creating subkeys
+## Creating subkeys
 
 Once we have a key either the one that we code in for the project to start with or one provided by a user we must use it to create subkeys
 
