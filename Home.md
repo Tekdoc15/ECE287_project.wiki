@@ -17,5 +17,7 @@ What do we need to do in order to meet that goal?
 *   Display encrypted hash on the 7 segment displays.
 
 *   Decode the encrypted hash and then display the user input.
+
+## [Project Demo](https://youtu.be/MuJubp8wAwM)
   
 
