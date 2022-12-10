@@ -17,8 +17,8 @@ We used a case statement in an always block that updated anytime one of the valu
   
 100: LSB portion of the encrypted string that was input by the user on the keyboard  
 001: MSB portion of the encrypted string that was input by the user on the keyboard  
-110: LSB portion of the encrypted string that was input by the user on the keyboard  
-111: MSB portion of the encrypted string that was input by the user on the keyboard  
+110: LSB portion of the decrypted string that was input by the user on the keyboard  
+111: MSB portion of the decrypted string that was input by the user on the keyboard  
 
 ## Project Misses
 
