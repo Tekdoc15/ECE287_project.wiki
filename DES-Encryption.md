@@ -10,6 +10,8 @@ If the key provided is not 64 bits in length we will need to pad it out to the p
 
 Once we have a key either the one that we code in for the project to start with or one provided by a user we must use it to create subkeys.
 
+### PC 1 Permutation
+
 The first step in creating the subkeys is to apply a permutation referred to as PC-1 which reorders the information according to the following table that is read from left to right and top to bottom
 
 |         PC-1         |
@@ -24,6 +26,8 @@ The first step in creating the subkeys is to apply a permutation referred to as 
 | 21 13 5 28 20 12 4 |
 
 After we have taken the 56 bit key and shifted the bits in accordance with the table above then we split the key into 2 28 bit parts and apply a series of left shifts on them, after doing this a total of 16 iterations we then put the 2 parts we split back together with their respective opposite pairs from each of the 16 iterations.
+
+### PC 2 Permutation
 
 We then take each of those 16 56 bit subkeys that we have created and run them through a second permutation referred to as PC-2 which shifts the bits around again.
 
@@ -40,6 +44,8 @@ We then take each of those 16 56 bit subkeys that we have created and run them t
 | 46 42 50 36 29 32 |
 
 Once we have done that we have finished the prep work needed with the key and can start to work on the actual data that we want to encrypt.
+
+## Encrypting the data string 
 
 The very first thing we do with the data that we are encrypting is run it through a Initial Permutation or IP which is again a set of bit shifts that follow a table that can be found below.
 
