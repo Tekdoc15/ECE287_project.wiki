@@ -10,15 +10,15 @@ A 64 bit value when converted to hexadecimal needs 16 hexadecimal values to prop
 
 We used a case statement in an always block that updated anytime one of the values being displayed or any of the inputs for the case statement were changed. This case statement displayed information as follows:
 
-000: LSB portion of the encrypted string that we predefined in code
-001: MSB portion of the encrypted string that we predefined in code
-010: LSB portion of the decrypted string that we predefined in code
-011: MSB portion of the decrypted string that we predefined in code
-
-100: LSB portion of the encrypted string that was input by the user on the keyboard
-001: MSB portion of the encrypted string that was input by the user on the keyboard
-110: LSB portion of the encrypted string that was input by the user on the keyboard
-111: MSB portion of the encrypted string that was input by the user on the keyboard
+000: LSB portion of the encrypted string that we predefined in code  
+001: MSB portion of the encrypted string that we predefined in code  
+010: LSB portion of the decrypted string that we predefined in code  
+011: MSB portion of the decrypted string that we predefined in code  
+  
+100: LSB portion of the encrypted string that was input by the user on the keyboard  
+001: MSB portion of the encrypted string that was input by the user on the keyboard  
+110: LSB portion of the encrypted string that was input by the user on the keyboard  
+111: MSB portion of the encrypted string that was input by the user on the keyboard  
 
 ## Project Misses
 
